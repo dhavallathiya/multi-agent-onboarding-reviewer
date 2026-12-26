@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp/
+
+# Builds
+dist/
+server/dist/
+client/dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Local SQLite database
+data/
+server/data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs & temp
+*.log
+npm-debug.log*
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
